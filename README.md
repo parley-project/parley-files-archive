@@ -134,7 +134,7 @@ symbolic links included).
    or non-ASCII user or group name). Each file's size must be given first, and exactly that many bytes
    written. The archive ends with two zero blocks, padded to 10,240 bytes. Checked with GNU tar 1.35
    and Python's tarfile.
-5. `Compression.GZIP` (the JDK's GZIP streams): `detect`, `decompress`, `compress(out, level)` and
+5. `Compression.GZIP` (parley-io's `us.bringardner.parley.io.compress.Compression`) (the JDK's GZIP streams): `detect`, `decompress`, `compress(out, level)` and
    `decompressIfCompressed`. Give `TarWriter` a `compress` stream for .tar.gz.
 
 ## Layer 2: the archive as FileSources (`us.bringardner.parley.files.archive`)
