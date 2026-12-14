@@ -30,7 +30,7 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.List;
 
-import us.bringardner.parley.files.archive.compress.Compression;
+import us.bringardner.parley.io.compress.Compression;
 import us.bringardner.parley.files.archive.format.ArchiveFormat;
 import us.bringardner.parley.files.archive.format.ArchiveReader;
 import us.bringardner.parley.files.archive.format.ArchiveStreamReader;

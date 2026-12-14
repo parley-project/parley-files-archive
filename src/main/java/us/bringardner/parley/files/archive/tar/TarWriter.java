@@ -51,7 +51,7 @@ import us.bringardner.parley.files.archive.format.ArchiveWriter;
  * <p>
  * Each file's size must be given before its data ({@link TarArchiveEntry.Builder#size(long)}), and
  * exactly that many bytes written: nothing is buffered. To gzip the archive, give the writer a
- * {@link us.bringardner.parley.files.archive.compress.Compression#compress(OutputStream)} stream.
+ * {@link us.bringardner.parley.io.compress.Compression#compress(OutputStream)} stream.
  */
 public final class TarWriter implements ArchiveWriter {
 

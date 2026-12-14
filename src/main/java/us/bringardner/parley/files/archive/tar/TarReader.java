@@ -37,7 +37,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import us.bringardner.parley.files.archive.compress.Compression;
+import us.bringardner.parley.io.compress.Compression;
 import us.bringardner.parley.files.archive.format.ArchiveEntry;
 import us.bringardner.parley.files.archive.format.ArchiveFormat;
 import us.bringardner.parley.files.archive.format.ArchiveReader;

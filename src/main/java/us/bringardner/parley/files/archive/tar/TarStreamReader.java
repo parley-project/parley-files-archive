@@ -32,7 +32,7 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 
-import us.bringardner.parley.files.archive.compress.Compression;
+import us.bringardner.parley.io.compress.Compression;
 import us.bringardner.parley.files.archive.format.ArchiveStreamReader;
 
 /**

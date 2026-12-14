@@ -42,7 +42,7 @@ import java.util.Random;
 
 import org.junit.jupiter.api.Test;
 
-import us.bringardner.parley.files.archive.compress.Compression;
+import us.bringardner.parley.io.compress.Compression;
 import us.bringardner.parley.files.archive.format.ArchiveEntry;
 import us.bringardner.parley.files.archive.format.ArchiveFormat;
 import us.bringardner.parley.files.archive.format.ArchiveFormats;

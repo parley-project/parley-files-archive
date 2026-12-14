@@ -74,6 +74,12 @@
 			<artifactId>parley-files</artifactId>
 			<version>${project.version}</version>
 		</dependency>
+		<!-- Compression (gzip for a tar.gz), shared with the servers and fsh -->
+		<dependency>
+			<groupId>us.bringardner.parley</groupId>
+			<artifactId>parley-io</artifactId>
+			<version>${project.version}</version>
+		</dependency>
 		<!-- The shared FileSource test support -->
 		<dependency>
 			<groupId>us.bringardner.parley</groupId>
